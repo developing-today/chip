@@ -14,7 +14,7 @@ description = """
 [dependencies]
 bevy = { version = "0.7.0", features = ["dynamic"] } # disable dynamic plugin before release
 bevy_prototype_lyon = "0.5.0"
-fraction = "0.15.1"
+fraction = "0.17.1"
 num-derive = "0.5.1"
 num-rational = "0.4.0"
 num-traits = "0.2.14"
